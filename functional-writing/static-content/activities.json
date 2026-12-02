@@ -1,0 +1,23 @@
+{
+  "activities": {
+    "edu.memphis.functional_writing/fw_week1": {
+      "availableVariants": {
+        "*": "supported"
+      },
+      "category": "other",
+      "description": {
+        "*": ""
+      },
+      "editPath": "week1.olx",
+      "editSource": "file:content",
+      "id": "edu.memphis.functional_writing/fw_week1",
+      "role": "activity",
+      "status": "usable",
+      "tag": "Vertical",
+      "title": {
+        "*": "Week 1 · Informing & Explaining"
+      }
+    }
+  },
+  "ok": true
+}

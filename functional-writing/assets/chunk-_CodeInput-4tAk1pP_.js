@@ -1,0 +1,1 @@
+import{f as r,t as i,r as c,j as d}from"./index-DquJik-r.js";import{C as f}from"./chunk-CodeEditor-Dsx01WFe.js";function g(e){const{id:x,fields:t,language:l="olx",height:s="300px"}=e,[,a]=r(e,t.value,null),{value:u}=i(e,{fallback:null}),o=c.useCallback(n=>{a(n)},[a]);return d.jsx(f,{value:u??"",onChange:o,language:l,height:s})}export{g as default};

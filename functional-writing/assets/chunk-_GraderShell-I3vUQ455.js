@@ -1,0 +1,1 @@
+import{b as t,j as e,aN as i}from"./index-DquJik-r.js";function m(a){const{kids:s}=t(a);return a.gradeMode==="immediate"?e.jsxs("div",{className:"lo-grader lo-grader--immediate",children:[s,e.jsx("span",{className:"lo-grader__status",children:e.jsx(i,{props:a,tag:"Correctness",id:`${a.id}_status`})})]}):e.jsx(e.Fragment,{children:s})}export{m as default};

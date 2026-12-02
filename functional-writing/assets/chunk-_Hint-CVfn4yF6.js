@@ -1,0 +1,1 @@
+import{b as r,j as s}from"./index-DquJik-r.js";function i(t){const{kids:n}=r(t);return s.jsx(s.Fragment,{children:n})}export{i as default};

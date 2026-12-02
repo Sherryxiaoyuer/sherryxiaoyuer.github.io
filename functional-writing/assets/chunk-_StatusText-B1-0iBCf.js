@@ -1,0 +1,1 @@
+import{l as i,i as l,j as r}from"./index-DquJik-r.js";function c(t){const{field:a="message",graderId:e}=t,s=i(t,e,a),n=l(t,s,{fallback:"",stateKey:e});return r.jsx("span",{children:String(n??"")})}export{c as default};

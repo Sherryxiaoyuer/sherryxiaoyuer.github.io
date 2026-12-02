@@ -1,0 +1,1 @@
+import{b as c,f as i,r as n,d as f}from"./index-DquJik-r.js";function o(e){const{mode:r="once"}=e;c(e);const[u,s]=i(e,e.fields.hasRun,!1),t=n.useRef(e);return t.current=e,n.useEffect(()=>{r==="each"&&(t.current.runtime.sideEffectFree||f(t.current))},[]),n.useEffect(()=>{r==="once"&&(u||t.current.runtime.sideEffectFree||(f(t.current),s(!0)))},[u,r]),null}export{o as default};

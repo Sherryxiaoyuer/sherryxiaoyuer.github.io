@@ -1,0 +1,1 @@
+import{b as n,j as r,r as s}from"./index-DquJik-r.js";const a=s.createContext(null);function u(e){const{kids:t}=n(e),o={parentStateKey:e.nodeInfo.stateKey,isCheckbox:e.loBlock.name==="CheckboxInput"};return r.jsx(a.Provider,{value:o,children:t})}export{a as ChoiceGroupContext,u as default};

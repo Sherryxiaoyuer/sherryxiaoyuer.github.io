@@ -1,0 +1,1 @@
+import o from"./chunk-_LineInput-sr4h_By-.js";import"./index-DquJik-r.js";import"./chunk-useInputField-h9BQvBV_.js";import"./chunk-inputInteraction-BPwfZWn8.js";import"./chunk-DisplayAnswer-DYPq6okT.js";import"./chunk-useGraderAnswer-9zK2nUNX.js";const i=t=>/^[0-9.e+-]*[ij]?$/i.test(t),d=t=>o({...t,updateValidator:i});export{d as default};

@@ -1,0 +1,10 @@
+{
+  "classes": [
+    "no-translanguaging"
+  ],
+  "eventServerUrl": false,
+  "routes": {
+    "/": "edu.memphis.functional_writing/fw_week1"
+  },
+  "title": "Functional Writing SBA"
+}

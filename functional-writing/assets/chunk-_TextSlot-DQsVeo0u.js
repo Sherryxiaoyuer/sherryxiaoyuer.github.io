@@ -1,0 +1,1 @@
+import{i as n,L as s,j as i}from"./index-DquJik-r.js";function r(t){const{id:o,fields:e}=t,l=n(t,e.value,{fallback:""}),a=n(t,e.state,{fallback:s.INIT});return a===s.INIT&&!l?null:a===s.RUNNING?i.jsx("span",{className:"text-slot text-slot--loading",children:"..."}):i.jsx("span",{className:"text-slot",children:l})}export{r as default};

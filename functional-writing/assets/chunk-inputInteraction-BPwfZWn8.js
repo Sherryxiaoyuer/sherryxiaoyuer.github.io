@@ -1,0 +1,1 @@
+import{aS as o,y as c,bq as d,aL as i}from"./index-DquJik-r.js";function u(e){const r=e.readOnly!==void 0,n=r?[]:o(e,{selector:t=>t.loBlock.isGrader,infer:!0}),a=c(t=>n.some(s=>d(t,e,s).correct===i.submitted));return r?!!e.readOnly:a}export{u};
